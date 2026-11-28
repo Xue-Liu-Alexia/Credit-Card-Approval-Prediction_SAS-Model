@@ -1,0 +1,258 @@
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     1
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information      
+
+                                          Class              Levels  Values  
+                                          ---------------  --------  --------
+                                          Type_Occupation         1  Others  
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                           Dependent Variable: Annual_income
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Type_Occupation          0          0.0000                          .          .
+                    Error                   99 1237163485275.0000 12496600861.3636
+                    Corrected Total         99 1237163485275.0000
+
+                               R-Square: 0.0000  Root MSE: 111788.1964  Mean: 189283.5000
+
+
+                                   Level of                ------Annual_income------
+                                   Type_Occupation       N         Mean      Std Dev
+
+                                   Others              100  189283.5000  111788.1964
+
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              GENDER           2  F M     
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                           Dependent Variable: Annual_income
+
+                   Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                   --------------------------------------------------------------------------------
+                   GENDER                   1 23676904406.8681 23676904406.8681       1.91     0.1699
+                   Error                   98 1213486580868.1318 12382516131.3075
+                   Corrected Total         99 1237163485275.0000
+
+                               R-Square: 0.0191  Root MSE: 111276.7547  Mean: 189283.5000
+
+
+                                   Level of                ------Annual_income------
+                                   GENDER                N         Mean      Std Dev
+
+                                   F                    65  177992.3077  115801.3349
+                                   M                    35  210252.8571  102218.0246
+
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     3
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              CHILDREN         3  0 1 2   
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                           Dependent Variable: Annual_income
+
+                   Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                   --------------------------------------------------------------------------------
+                   CHILDREN                 2 22862563443.1476 11431281721.5738       0.91     0.4047
+                   Error                   97 1214300921831.8523 12518566204.4521
+                   Corrected Total         99 1237163485275.0000
+
+                               R-Square: 0.0185  Root MSE: 111886.3987  Mean: 189283.5000
+
+
+                                   Level of                ------Annual_income------
+                                   CHILDREN              N         Mean      Std Dev
+
+                                   0                    77  181069.4805  109788.3281
+                                   1                    19  218368.4211  124014.4304
+                                   2                     4  209250.0000   84467.4494
+
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     4
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                          
+
+                      Class          Levels  Values                                              
+                      -----------  --------  ----------------------------------------------------
+                      Type_Income         4  Commercial associate Pensioner State servant Working
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                           Dependent Variable: Annual_income
+
+                   Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                   --------------------------------------------------------------------------------
+                   Type_Income              3 78017550729.5455 26005850243.1818       2.15     0.0985
+                   Error                   96 1159145934545.4546 12074436818.1818
+                   Corrected Total         99 1237163485275.0000
+
+                               R-Square: 0.0631  Root MSE: 109883.7423  Mean: 189283.5000
+
+
+                                 Level of                    ------Annual_income------
+                                 Type_Income               N         Mean      Std Dev
+
+                                 Commercial associate     22  192845.4545   88979.4344
+                                 Pensioner                25  173700.0000  119327.8048
+                                 State servant             8  281250.0000  229770.8486
+                                 Working                  45  179850.0000   79997.2017
+
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     5
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                                       
+
+         Class        Levels  Values                                                                          
+         ---------  --------  --------------------------------------------------------------------------------
+         EDUCATION         4  Higher education Incomplete higher Lower secondary Secondary / secondary special
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                           Dependent Variable: Annual_income
+
+                  Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                  --------------------------------------------------------------------------------
+                  EDUCATION                3 182805056579.3478 60935018859.7826       5.55     0.0015
+                  Error                   96 1054358428695.6522 10982900298.9130
+                  Corrected Total         99 1237163485275.0000
+
+                               R-Square: 0.1478  Root MSE: 104799.3335  Mean: 189283.5000
+
+
+                             Level of                             ------Annual_income------
+                             EDUCATION                          N         Mean      Std Dev
+
+                             Higher education                  27  256500.0000  152347.0229
+                             Incomplete higher                  3  229500.0000  156726.6729
+                             Lower secondary                    1  112500.0000       0.0000
+                             Secondary / secondary special     69  162345.6522   76867.1437
+
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     6
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                               
+
+                 Class             Levels  Values                                                     
+                 --------------  --------  -----------------------------------------------------------
+                 Marital_status         5  Civil marriage Married Separated Single / not married Widow
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                           Dependent Variable: Annual_income
+
+                   Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                   --------------------------------------------------------------------------------
+                   Marital_status           4 92640500308.4448 23160125077.1112       1.92     0.1130
+                   Error                   95 1144522984966.5552 12047610368.0690
+                   Corrected Total         99 1237163485275.0000
+
+                               R-Square: 0.0749  Root MSE: 109761.6070  Mean: 189283.5000
+
+
+                                 Level of                    ------Annual_income------
+                                 Marital_status            N         Mean      Std Dev
+
+                                 Civil marriage            5  202500.0000   71151.2474
+                                 Married                  69  199976.0870  121510.2745
+                                 Separated                 3  283500.0000  189695.1502
+                                 Single / not married     13  156115.3846   55033.3815
+                                 Widow                    10  123750.0000   36450.3086
+
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     7
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                                          
+
+      Class           Levels  Values                                                                             
+      ------------  --------  -----------------------------------------------------------------------------------
+      Housing_type         5  Co-op apartment House / apartment Municipal apartment Rented apartment With parents
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                           Dependent Variable: Annual_income
+
+                   Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                   --------------------------------------------------------------------------------
+                   Housing_type             4 13409993025.0000 3352498256.2500       0.26     0.9027
+                   Error                   95 1223753492250.0000 12881615707.8947
+                   Corrected Total         99 1237163485275.0000
+
+                               R-Square: 0.0108  Root MSE: 113497.2057  Mean: 189283.5000
+
+
+                                  Level of                   ------Annual_income------
+                                  Housing_type             N         Mean      Std Dev
+
+                                  Co-op apartment          1  135000.0000       0.0000
+                                  House / apartment       90  187315.0000  112304.9366
+                                  Municipal apartment      1  157500.0000       0.0000
+                                  Rented apartment         1  202500.0000       0.0000
+                                  With parents             7  225000.0000  129903.8106
+
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     8
+
+                        label=0
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  Annual_income
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.796363    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.180660    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.597082    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  3.484185    Pr > A-Sq   <0.0050
+
+
+                        label=1
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  Annual_income
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.738712    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.281726    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.457589    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  2.545308    Pr > A-Sq   <0.0050
+

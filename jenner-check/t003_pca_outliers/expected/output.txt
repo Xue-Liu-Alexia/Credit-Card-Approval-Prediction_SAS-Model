@@ -1,0 +1,70 @@
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     1
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations       100
+                                                 Variables            3
+
+                                                   Simple Statistics                 
+
+                                            Annual_income          Age  Employed_Year
+
+                                  Mean        189283.5000  45.66000000    4.811000000
+                                  StD         111788.1964  11.59433857    6.185073185
+
+                                                  Correlation Matrix                  
+
+                                                Annual_income       Age  Employed_Year
+
+                                 Annual_income         1.0000   -0.1591         0.0426
+                                 Age                  -0.1591    1.0000        -0.1601
+                                 Employed_Year         0.0426   -0.1601         1.0000
+
+                                     Eigenvalues of the Correlation Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  1.24803534  0.29061762      0.4160      0.4160
+                                   2  0.95741772  0.16287079      0.3191      0.7352
+                                   3  0.79454693                  0.2648      1.0000
+
+                                                     Eigenvectors                
+
+                                                        Prin1     Prin2     Prin3
+
+                                      Annual_income  0.521810  0.709444  0.473712
+                                      Age            -.673090  0.001250  0.739560
+                                      Employed_Year  0.524085  -.704760  0.478172
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     2
+
+                                                   The CORR Procedure
+
+                                3  With Variables:  Prin1    Prin2    Prin3
+                                3       Variables:  Annual_income Age      Employed_Year
+
+
+                                                   Simple Statistics
+
+               Variable              N          Mean       Std Dev         Sum      Minimum       Maximum
+
+               Prin1               100      -0.00000       1.11716  -1.787E-14     -2.03586       2.63740
+               Prin2               100      -0.00000       0.97848  -1.665E-15     -3.08198       3.90043
+               Prin3               100       0.00000       0.89137   2.276E-14     -1.77934       2.55004
+               Annual_income       100  189283.50000  111788.19643    18928350  54000.00000  787500.00000
+               Age                 100      45.66000      11.59434        4566     24.00000      66.00000
+               Employed_Year       100       4.81100       6.18507   481.10000      0.00000      32.60000
+
+
+                                       Pearson Correlation Coefficients, N = 100
+                                              Prob > |r| under H0: Rho=0
+
+                                          Annual_income           Age  Employed_Year
+
+                                   Prin1        0.58294      -0.75195        0.58548
+                                                 <.0001        <.0001         <.0001
+
+                                   Prin2        0.69418       0.00122       -0.68959
+                                                 <.0001        0.9904         <.0001
+
+                                   Prin3        0.42225       0.65922        0.42623
+                                                 <.0001        <.0001         <.0001
