@@ -1,0 +1,301 @@
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information                                           
+
+     Class             Levels  Values                                                                             
+     --------------  --------  -----------------------------------------------------------------------------------
+     GENDER                 2  F M                                                                                
+     Type_Income            4  Commercial associate Pensioner State servant Working                               
+     Marital_status         5  Civil marriage Married Separated Single / not married Widow                        
+     Housing_type           5  Co-op apartment House / apartment Municipal apartment Rented apartment With parents
+     Family_Members         4  1 2 3 4                                                                            
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                   The GLM Procedure
+                                               Dependent Variable: label                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  18      2.78784819   0.15488045      0.79    0.7103
+                       Error                  81     15.96215181   0.19706360                    
+                       Corrected Total        99     18.75000000                                 
+
+                                       R-Square  Coeff Var  Root MSE  label Mean
+                                       --------  ---------  --------  ----------
+                                       0.148685   177.5674  0.443918    0.250000
+
+                         Source                DF  Type III SS  Mean Square   F Value    Pr > F
+                         --------------  --------  -----------  -----------  --------  --------
+                         GENDER                 1   0.06920861   0.06920861      0.35    0.5551
+                         Annual_income          1   0.00000005   0.00000005      0.00    0.9996
+                         Type_Income            3   0.90801209   0.30267070      1.54    0.2115
+                         Marital_status         4   0.08901950   0.02225487      0.11    0.9776
+                         Housing_type           4   0.88454561   0.22113640      1.12    0.3519
+                         Family_Members         3   0.04586149   0.01528716      0.08    0.9720
+                         Age                    1   0.20254377   0.20254377      1.03    0.3137
+                         Employed_Day           1   0.32098195   0.32098195      1.63    0.2055
+
+                                                    Parameter Estimates                                                    
+
+Parameter                                  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits             
+-----------------------------------  --------------  --------------  --------  --------  ---------------------  -----------
+Intercept                             0.082871606 B      0.49973526      0.17    0.8687           -0.911444808  1.077188020
+GENDER F                             -0.062375062 B      0.10525291     -0.59    0.5551           -0.271795348  0.147045223
+GENDER M                              0.000000000 B               .         .         .                                    
+Annual_income                        -0.000000000        0.00000044     -0.00    0.9996           -0.000000868  0.000000868
+Type_Income Commercial associate      0.221101591 B      0.13567456      1.63    0.1071           -0.048848225  0.491051407
+Type_Income Pensioner                -0.114501285 B      0.17330569     -0.66    0.5107           -0.459325242  0.230322671
+Type_Income State servant            -0.060295864 B      0.20636911     -0.29    0.7709           -0.470905651  0.350313922
+Type_Income Working                   0.000000000 B               .         .         .                                    
+Marital_status Civil marriage        -0.065539238 B      0.41706829     -0.16    0.8755           -0.895374306  0.764295830
+Marital_status Married                0.027034157 B      0.36504415      0.07    0.9411           -0.699289191  0.753357505
+Marital_status Separated              0.078575020 B      0.30912698      0.25    0.8000           -0.536490707  0.693640748
+Marital_status Single / not married  -0.065967203 B      0.20865614     -0.32    0.7527           -0.481127474  0.349193069
+Marital_status Widow                  0.000000000 B               .         .         .                                    
+Housing_type Co-op apartment          0.687508780 B      0.53078997      1.30    0.1989           -0.368596756  1.743614317
+Housing_type House / apartment       -0.004606137 B      0.19571030     -0.02    0.9813           -0.394008254  0.384795979
+Housing_type Municipal apartment      0.625381980 B      0.50339651      1.24    0.2177           -0.376219179  1.626983140
+Housing_type Rented apartment        -0.359752297 B      0.49577863     -0.73    0.4702           -1.346196258  0.626691664
+Housing_type With parents             0.000000000 B               .         .         .                                    
+Family_Members 1                     -0.053942745 B      0.42292697     -0.13    0.8988           -0.895434749  0.787549259
+Family_Members 2                     -0.080938062 B      0.26965679     -0.30    0.7648           -0.617470485  0.455594361
+Family_Members 3                     -0.116525140 B      0.26566530     -0.44    0.6621           -0.645115752  0.412065472
+Family_Members 4                      0.000000000 B               .         .         .                                    
+Age                                   0.006727217        0.00663558      1.01    0.3137           -0.006475515  0.019929950
+Employed_Day                         -0.000029629        0.00002322     -1.28    0.2055           -0.000075821  0.000016563
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+                                                  Least Squares Means                          
+
+                                                                   H0:LSMean1=LSMean2
+                                       label   Standard                                  LSMEAN
+                         GENDER       LSMEAN      Error  Pr > |t|            Pr > |t|    Number
+                         --------  ---------  ---------  --------  ------------------  --------
+                         F         0.4087705  0.2296726    0.0789              0.5551         1
+                         M         0.4711455  0.2360405    0.0493                             2
+
+                                         Least Squares Means for Effect GENDER   
+
+                                                            95% Confidence Limits
+                                                     label                       
+                                       GENDER       LSMEAN                       
+                                       --------  ---------  ----------  ---------
+                                       F         0.4087705   -0.048206   0.865747
+                                       M         0.4711455    0.001499   0.940792
+
+                                         Least Squares Means for Effect GENDER                    
+
+                                                     95% Confidence Limits for LSMean(i)-LSMean(j)
+                                         Difference                                               
+                                            Between                                               
+                            i         j       Means                                               
+                     --------  --------  ----------  ----------------------  ---------------------
+                            1         2   -0.062375               -0.271795               0.147045
+
+                                                  Least Squares Means                      
+
+                                                       label   Standard              LSMEAN
+                             Type_Income              LSMEAN      Error  Pr > |t|    Number
+                             --------------------  ---------  ---------  --------  --------
+                             Commercial associate  0.6494835  0.2312750    0.0062         1
+                             Pensioner             0.3138806  0.2527828    0.2179         2
+                             State servant         0.3680860  0.2739150    0.1828         3
+                             Working               0.4283819  0.2621785    0.1062         4
+
+                                       Least Squares Means for effect Type_Income   
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)      
+                                                
+                                               Dependent Variable: label            
+
+                                    i/j              1         2         3         4
+                                    --------  --------  --------  --------  --------
+                                    1                     0.0627    0.1988    0.1071
+                                    2           0.0627              0.8116    0.5107
+                                    3           0.1988    0.8116              0.7709
+                                    4           0.1071    0.5107    0.7709          
+
+                                       Least Squares Means for Effect Type_Income      
+
+                                                                  95% Confidence Limits
+                                                           label                       
+                                 Type_Income              LSMEAN                       
+                                 --------------------  ---------  ----------  ---------
+                                 Commercial associate  0.6494835    0.189319   1.109648
+                                 Pensioner             0.3138806   -0.189078   0.816839
+                                 State servant         0.3680860   -0.176919   0.913091
+                                 Working               0.4283819   -0.093271   0.950035
+
+                                      Least Squares Means for Effect Type_Income                  
+
+                                                     95% Confidence Limits for LSMean(i)-LSMean(j)
+                                         Difference                                               
+                                            Between                                               
+                            i         j       Means                                               
+                     --------  --------  ----------  ----------------------  ---------------------
+                            1         2    0.335603               -0.018168               0.689374
+                            1         3    0.281397               -0.150735               0.713530
+                            1         4    0.221102               -0.048848               0.491051
+                            2         3   -0.054205               -0.505293               0.396882
+                            2         4   -0.114501               -0.459325               0.230323
+                            3         4   -0.060296               -0.470906               0.350314
+
+                                                  Least Squares Means                      
+
+                                                       label   Standard              LSMEAN
+                             Marital_status           LSMEAN      Error  Pr > |t|    Number
+                             --------------------  ---------  ---------  --------  --------
+                             Civil marriage        0.3795982  0.2904566    0.1949         1
+                             Married               0.4721716  0.2014266    0.0215         2
+                             Separated             0.5237125  0.4168353    0.2126         3
+                             Single / not married  0.3791702  0.3176719    0.2361         4
+                             Widow                 0.4451374  0.3303666    0.1816         5
+
+                                     Least Squares Means for effect Marital_status       
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)           
+                                                          
+                                               Dependent Variable: label                 
+
+                               i/j              1         2         3         4         5
+                               --------  --------  --------  --------  --------  --------
+                               1                     0.6750    0.7606    0.9991    0.8755
+                               2           0.6750              0.9049    0.7851    0.9411
+                               3           0.7606    0.9049              0.6309    0.8000
+                               4           0.9991    0.7851    0.6309              0.7527
+                               5           0.8755    0.9411    0.8000    0.7527          
+
+                                     Least Squares Means for Effect Marital_status     
+
+                                                                  95% Confidence Limits
+                                                           label                       
+                                 Marital_status           LSMEAN                       
+                                 --------------------  ---------  ----------  ---------
+                                 Civil marriage        0.3795982   -0.198319   0.957516
+                                 Married               0.4721716    0.071396   0.872947
+                                 Separated             0.5237125   -0.305659   1.353084
+                                 Single / not married  0.3791702   -0.252897   1.011238
+                                 Widow                 0.4451374   -0.212188   1.102463
+
+                                     Least Squares Means for Effect Marital_status                
+
+                                                     95% Confidence Limits for LSMean(i)-LSMean(j)
+                                         Difference                                               
+                                            Between                                               
+                            i         j       Means                                               
+                     --------  --------  ----------  ----------------------  ---------------------
+                            1         2   -0.092573               -0.530281               0.345134
+                            1         3   -0.144114               -1.082125               0.793896
+                            1         4    0.000428               -0.769802               0.770658
+                            1         5   -0.065539               -0.895374               0.764296
+                            2         3   -0.051541               -0.907232               0.804150
+                            2         4    0.093001               -0.583485               0.769487
+                            2         5    0.027034               -0.699289               0.753358
+                            3         4    0.144542               -0.451738               0.740822
+                            3         5    0.078575               -0.536491               0.693641
+                            4         5   -0.065967               -0.481127               0.349193
+
+                                                  Least Squares Means                      
+
+                                                       label   Standard              LSMEAN
+                             Housing_type             LSMEAN      Error  Pr > |t|    Number
+                             -------------------  ----------  ---------  --------  --------
+                             Co-op apartment       0.9377603  0.4926632    0.0605         1
+                             House / apartment     0.2456454  0.1512076    0.1081         2
+                             Municipal apartment   0.8756335  0.5055594    0.0871         3
+                             Rented apartment     -0.1095008  0.5083957    0.8300         4
+                             With parents          0.2502515  0.2388698    0.2979         5
+
+                                      Least Squares Means for effect Housing_type        
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)           
+                                                          
+                                               Dependent Variable: label                 
+
+                               i/j              1         2         3         4         5
+                               --------  --------  --------  --------  --------  --------
+                               1                     0.1538    0.9283    0.1363    0.1989
+                               2           0.1538              0.1965    0.4628    0.9813
+                               3           0.9283    0.1965              0.1333    0.2177
+                               4           0.1363    0.4628    0.1333              0.4702
+                               5           0.1989    0.9813    0.2177    0.4702          
+
+                                      Least Squares Means for Effect Housing_type      
+
+                                                                  95% Confidence Limits
+                                                           label                       
+                                 Housing_type             LSMEAN                       
+                                 -------------------  ----------  ----------  ---------
+                                 Co-op apartment       0.9377603   -0.042485   1.918005
+                                 House / apartment     0.2456454   -0.055210   0.546501
+                                 Municipal apartment   0.8756335   -0.130271   1.881538
+                                 Rented apartment     -0.1095008   -1.121049   0.902047
+                                 With parents          0.2502515   -0.225024   0.725527
+
+                                      Least Squares Means for Effect Housing_type                 
+
+                                                     95% Confidence Limits for LSMean(i)-LSMean(j)
+                                         Difference                                               
+                                            Between                                               
+                            i         j       Means                                               
+                     --------  --------  ----------  ----------------------  ---------------------
+                            1         2    0.692115               -0.264313               1.648543
+                            1         3    0.062127               -1.308080               1.432334
+                            1         4    1.047261               -0.337755               2.432277
+                            1         5    0.687509               -0.368597               1.743614
+                            2         3   -0.629988               -1.592474               0.332498
+                            2         4    0.355146               -0.602741               1.313033
+                            2         5   -0.004606               -0.394008               0.384796
+                            3         4    0.985134               -0.307442               2.277710
+                            3         5    0.625382               -0.376219               1.626983
+                            4         5   -0.359752               -1.346196               0.626692
+
+                                                  Least Squares Means                   
+
+                                                    label   Standard              LSMEAN
+                                Family_Members     LSMEAN      Error  Pr > |t|    Number
+                                --------------  ---------  ---------  --------  --------
+                                1               0.4488667  0.2188541    0.0435         1
+                                2               0.4218714  0.2736289    0.1270         2
+                                3               0.3862843  0.2880841    0.1837         3
+                                4               0.5028095  0.3770428    0.1861         4
+
+                                     Least Squares Means for effect Family_Members  
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)      
+                                                
+                                               Dependent Variable: label            
+
+                                    i/j              1         2         3         4
+                                    --------  --------  --------  --------  --------
+                                    1                     0.9357    0.8531    0.8988
+                                    2           0.9357              0.8076    0.7648
+                                    3           0.8531    0.8076              0.6621
+                                    4           0.8988    0.7648    0.6621          
+
+                                     Least Squares Means for Effect Family_Members  
+
+                                                               95% Confidence Limits
+                                                        label                       
+                                    Family_Members     LSMEAN                       
+                                    --------------  ---------  ----------  ---------
+                                    1               0.4488667    0.013416   0.884318
+                                    2               0.4218714   -0.122564   0.966307
+                                    3               0.3862843   -0.186913   0.959481
+                                    4               0.5028095   -0.247387   1.253006
+
+                                     Least Squares Means for Effect Family_Members                
+
+                                                     95% Confidence Limits for LSMean(i)-LSMean(j)
+                                         Difference                                               
+                                            Between                                               
+                            i         j       Means                                               
+                     --------  --------  ----------  ----------------------  ---------------------
+                            1         2    0.026995               -0.636958               0.690949
+                            1         3    0.062582               -0.607947               0.733112
+                            1         4   -0.053943               -0.895435               0.787549
+                            2         3    0.035587               -0.254151               0.325325
+                            2         4   -0.080938               -0.617470               0.455594
+                            3         4   -0.116525               -0.645116               0.412065
+

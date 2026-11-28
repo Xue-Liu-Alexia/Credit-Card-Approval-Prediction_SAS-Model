@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-28T11:06:24.014921Z",
+  "_captured_run_id": "r_7b7858c45ff847ff85288febe0c5c344",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set PROJECT.CREDITCARD has 100 observations and 19 variables.",
+    "NOTE: The data set PROJECT.CREDITCARD2 has 100 observations and 23 variables.",
+    "NOTE: The data set PROJECT.CREDITCARD2 has 100 observations and 23 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

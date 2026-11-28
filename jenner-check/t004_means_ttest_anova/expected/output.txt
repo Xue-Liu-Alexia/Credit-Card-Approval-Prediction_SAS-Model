@@ -1,0 +1,612 @@
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     1
+
+                  Car_     Propert_                 Annual_
+ Obs    GENDER    Owner     Owner      CHILDREN     income     Type_Income             EDUCATION
+
+   1      F         N         Y            0       -0.28432    Commercial associate    Secondary / secondary special
+   2      F         Y         Y            0       -0.28432    Working                 Secondary / secondary special
+   3      F         N         Y            0       -0.08305    Pensioner               Secondary / secondary special
+   4      F         N         Y            0       -0.88814    Pensioner               Secondary / secondary special
+   5      M         Y         Y            0        0.31950    Working                 Secondary / secondary special
+   6      F         N         Y            0        0.23899    Working                 Secondary / secondary special
+   7      M         Y         Y            1        0.11823    Working                 Secondary / secondary special
+   8      M         N         N            0       -0.08305    Commercial associate    Higher education
+   9      M         Y         Y            1        2.33224    Pensioner               Secondary / secondary special
+  10      M         Y         Y            0        0.11823    Commercial associate    Secondary / secondary special
+  11      F         Y         N            0       -0.48559    Pensioner               Secondary / secondary special
+  12      F         N         Y            0        0.11823    Working                 Higher education
+  13      F         N         Y            0       -0.36483    Pensioner               Secondary / secondary special
+  14      F         Y         N            0        1.12460    Commercial associate    Secondary / secondary special
+  15      F         N         Y            1       -0.88814    Commercial associate    Secondary / secondary special
+  16      F         N         Y            0       -0.48559    Working                 Secondary / secondary special
+  17      F         Y         Y            2        1.12460    State servant           Secondary / secondary special
+  18      M         N         N            0        0.72205    Working                 Secondary / secondary special
+  19      F         Y         Y            0        0.31950    Commercial associate    Higher education
+  20      F         N         Y            0       -0.76738    Working                 Secondary / secondary special
+  21      F         N         Y            0       -0.48559    Working                 Secondary / secondary special
+  22      F         Y         Y            1       -0.28432    Working                 Secondary / secondary special
+  23      F         N         Y            0        2.09071    Commercial associate    Secondary / secondary special
+  24      M         Y         Y            0        0.23094    Commercial associate    Secondary / secondary special
+  25      F         N         Y            1        0.72205    State servant           Secondary / secondary special
+  26      F         N         N            0        0.11823    Pensioner               Higher education
+  27      M         Y         Y            0       -0.28432    Working                 Secondary / secondary special
+  28      F         N         Y            2       -0.68687    Commercial associate    Secondary / secondary special
+  29      F         N         N            0       -0.68687    State servant           Secondary / secondary special
+  30      M         Y         N            0       -0.96865    Working                 Secondary / secondary special
+  31      F         N         Y            0       -0.28432    Working                 Secondary / secondary special
+  32      F         N         N            0       -0.84788    Working                 Higher education
+  33      M         Y         N            1       -0.48559    Commercial associate    Secondary / secondary special
+  34      M         N         Y            0       -0.68687    Commercial associate    Higher education
+  35      F         N         N            0       -1.08941    Working                 Secondary / secondary special
+  36      M         Y         N            2        0.31950    State servant           Higher education
+  37      F         N         Y            0       -0.48559    Working                 Secondary / secondary special
+  38      M         N         N            1       -0.28432    Working                 Secondary / secondary special
+  39      F         N         Y            0       -0.28432    Pensioner               Secondary / secondary special
+  40      M         Y         Y            1       -0.08305    Commercial associate    Incomplete higher
+  41      M         Y         Y            1       -0.00254    Working                 Higher education
+  42      F         N         Y            0       -0.48559    Pensioner               Secondary / secondary special
+  43      F         Y         Y            0        1.52714    State servant           Higher education
+  44      F         N         N            0        0.11823    Working                 Secondary / secondary special
+  45      F         Y         Y            0        0.11823    Working                 Higher education
+  46      M         Y         Y            1        1.12460    Working                 Higher education
+  47      M         Y         Y            0        1.92969    Working                 Higher education
+  48      F         N         N            0       -0.68687    Pensioner               Secondary / secondary special
+  49      F         N         Y            0       -0.56610    Commercial associate    Higher education
+  50      M         Y         Y            0        0.05785    Working                 Secondary / secondary special
+  51      M         Y         N            1       -0.80763    Pensioner               Secondary / secondary special
+  52      F         N         Y            0       -0.68687    Pensioner               Secondary / secondary special
+  53      F         N         Y            0       -0.44534    Working                 Secondary / secondary special
+  54      M         N         Y            0        0.72205    Working                 Secondary / secondary special
+  55      F         Y         N            1        2.33224    Working                 Higher education
+  56      M         N         N            0       -0.48559    Working                 Secondary / secondary special
+  57      F         N         Y            0       -0.56610    Commercial associate    Higher education
+  58      F         Y         Y            0       -0.68687    Working                 Higher education
+  59      F         Y         N            0       -0.48559    Working                 Secondary / secondary special
+  60      M         Y         Y            1       -0.36483    Working                 Secondary / secondary special
+  61      M         Y         Y            1       -0.68687    Working                 Secondary / secondary special
+  62      F         N         Y            0       -0.68687    Pensioner               Secondary / secondary special
+  63      M         Y         Y            0        2.33224    Pensioner               Higher education
+  64      F         N         Y            2       -0.04279    Working                 Secondary / secondary special
+  65      M         N         Y            0       -0.28432    Commercial associate    Secondary / secondary special
+  66      M         Y         Y            0       -0.68687    Pensioner               Lower secondary
+  67      M         Y         Y            0        0.11823    Commercial associate    Secondary / secondary special
+  68      M         N         N            1        2.53351    Pensioner               Higher education
+  69      F         N         Y            0       -0.48559    Working                 Secondary / secondary special
+  70      F         N         N            0       -1.08941    Pensioner               Secondary / secondary special
+  71      F         Y         N            1        0.31950    Working                 Higher education
+  72      F         N         Y            0       -0.28432    Pensioner               Secondary / secondary special
+  73      M         Y         N            0       -0.28432    Commercial associate    Higher education
+  74      F         N         Y            0       -1.04916    Working                 Secondary / secondary special
+  75      M         Y         Y            0       -0.28432    Working                 Secondary / secondary special
+  76      F         Y         N            0       -0.68687    State servant           Secondary / secondary special
+  77      F         N         Y            0       -0.68687    Pensioner               Secondary / secondary special
+  78      M         N         Y            0       -0.28432    Commercial associate    Higher education
+  79      F         N         Y            0       -0.48559    Commercial associate    Secondary / secondary special
+  80      F         N         Y            0       -0.76738    Working                 Incomplete higher
+  81      M         Y         Y            0       -0.92839    Pensioner               Secondary / secondary special
+  82      F         N         N            0       -0.48559    Working                 Secondary / secondary special
+  83      F         Y         N            0        1.12460    Working                 Higher education
+  84      F         N         N            0       -0.36483    Pensioner               Secondary / secondary special
+  85      F         Y         Y            0        1.92969    Commercial associate    Incomplete higher
+  86      F         Y         Y            0        0.56103    Working                 Secondary / secondary special
+  87      F         N         Y            0        5.35134    State servant           Higher education
+  88      F         N         Y            0        0.72205    Pensioner               Higher education
+  89      F         N         Y            0       -0.76738    Working                 Secondary / secondary special
+  90      F         N         Y            0       -0.08305    Working                 Higher education
+  91      M         Y         Y            0        0.11823    Working                 Secondary / secondary special
+  92      F         N         Y            0       -0.56610    Pensioner               Secondary / secondary special
+  93      F         Y         Y            1       -0.28432    Commercial associate    Higher education
+  94      M         Y         Y            1        0.72205    Pensioner               Secondary / secondary special
+  95      F         N         N            0       -1.21018    Pensioner               Secondary / secondary special
+  96      F         N         N            0       -0.96865    Pensioner               Secondary / secondary special
+  97      F         Y         N            0        0.31950    Working                 Higher education
+  98      F         Y         N            0       -0.48559    Working                 Secondary / secondary special
+  99      M         N         Y            0        0.72205    Commercial associate    Secondary / secondary special
+ 100      F         Y         N            1       -1.08941    State servant           Secondary / secondary special
+
+                                                       Birthday_    Employed_    Work_             EMAIL_      Type_
+ Obs    Marital_status          Housing_type             count         days      Phone    Phone      ID      Occupation
+
+   1    Married                 House / apartment        -19310        -1477       0        0         0        Others
+   2    Married                 House / apartment        -18950        -1002       1        1         0        Others
+   3    Married                 House / apartment        -23365       365243       0        0         0        Others
+   4    Married                 House / apartment        -22034       365243       0        0         0        Others
+   5    Married                 House / apartment        -17915        -3366       0        0         0        Others
+   6    Married                 House / apartment        -15569        -1639       1        0         0        Others
+   7    Married                 House / apartment        -10218         -313       1        0         0        Others
+   8    Single / not married    House / apartment         -9488        -1505       0        0         0        Others
+   9    Married                 House / apartment        -18173         -678       0        1         1        Others
+  10    Married                 House / apartment        -17585         -235       0        0         0        Others
+  11    Married                 House / apartment        -23324       365243       0        1         0        Others
+  12    Married                 House / apartment        -10669        -1495       0        0         0        Others
+  13    Married                 House / apartment        -20846       365243       0        0         0        Others
+  14    Civil marriage          House / apartment        -19801        -1077       0        1         0        Others
+  15    Married                 House / apartment        -10175        -1966       0        1         0        Others
+  16    Widow                   House / apartment        -14394         -919       0        1         0        Others
+  17    Married                 House / apartment        -12348        -1220       0        0         0        Others
+  18    Married                 With parents             -11768         -622       1        1         0        Others
+  19    Single / not married    With parents             -10681        -2152       0        1         0        Others
+  20    Married                 House / apartment        -10396         -564       0        0         1        Others
+  21    Single / not married    House / apartment        -17579        -1904       1        0         0        Others
+  22    Married                 House / apartment        -14222         -141       1        1         0        Others
+  23    Separated               House / apartment        -13480        -3153       0        0         0        Others
+  24    Married                 House / apartment        -19175        -1285       0        1         0        Others
+  25    Married                 House / apartment        -14400        -2512       0        0         0        Others
+  26    Single / not married    House / apartment        -23290       365243       0        0         0        Others
+  27    Married                 House / apartment         -9927         -828       0        0         0        Others
+  28    Married                 House / apartment        -12135         -925       0        0         0        Others
+  29    Married                 With parents             -17164        -9363       0        0         0        Others
+  30    Married                 House / apartment        -17660        -3261       1        1         0        Others
+  31    Married                 House / apartment        -14425        -4568       1        1         0        Others
+  32    Married                 House / apartment        -16825         -196       0        0         0        Others
+  33    Single / not married    House / apartment        -13030        -1626       0        1         0        Others
+  34    Married                 House / apartment        -20103         -555       0        0         0        Others
+  35    Married                 With parents             -16182        -2827       1        1         0        Others
+  36    Married                 With parents             -10937        -1539       0        0         0        Others
+  37    Civil marriage          House / apartment        -16300        -9698       0        0         1        Others
+  38    Married                 House / apartment        -16424        -1458       0        0         0        Others
+  39    Single / not married    House / apartment        -24216       365243       0        0         0        Others
+  40    Civil marriage          House / apartment        -15547        -6645       0        0         0        Others
+  41    Married                 House / apartment        -13317        -3663       0        0         0        Others
+  42    Married                 House / apartment        -23035       365243       0        1         0        Others
+  43    Separated               House / apartment        -19305        -1905       0        0         0        Others
+  44    Married                 With parents             -12869         -340       1        1         0        Others
+  45    Widow                   House / apartment        -11998        -1497       0        0         0        Others
+  46    Married                 House / apartment        -17318         -552       0        1         0        Others
+  47    Married                 House / apartment        -11723        -1830       1        0         1        Others
+  48    Married                 House / apartment        -24001       365243       0        0         0        Others
+  49    Single / not married    House / apartment        -18907        -2470       0        0         0        Others
+  50    Married                 House / apartment        -18836         -931       1        1         0        Others
+  51    Married                 House / apartment        -18692       365243       0        1         0        Others
+  52    Married                 House / apartment        -21876       365243       0        1         1        Others
+  53    Married                 House / apartment        -18730         -157       0        0         1        Others
+  54    Married                 House / apartment        -16896         -248       0        0         0        Others
+  55    Married                 House / apartment        -15045        -4686       0        1         0        Others
+  56    Married                 House / apartment        -10368        -1259       1        0         0        Others
+  57    Single / not married    House / apartment        -18907        -2470       0        0         0        Others
+  58    Married                 House / apartment        -10101         -505       1        1         0        Others
+  59    Married                 House / apartment        -18197         -657       0        0         0        Others
+  60    Married                 House / apartment        -14962        -5176       0        0         0        Others
+  61    Married                 House / apartment        -11279         -508       0        0         0        Others
+  62    Widow                   House / apartment        -23018       365243       0        0         0        Others
+  63    Married                 House / apartment        -23451       365243       0        0         0        Others
+  64    Married                 House / apartment         -9912        -1707       1        1         0        Others
+  65    Married                 House / apartment        -20867        -1266       0        1         0        Others
+  66    Married                 House / apartment        -21719       365243       0        1         0        Others
+  67    Married                 Rented apartment         -10482        -2654       0        0         0        Others
+  68    Married                 With parents              -8907         -913       0        0         1        Others
+  69    Married                 House / apartment        -13211         -777       1        1         0        Others
+  70    Separated               House / apartment        -21516       365243       0        0         0        Others
+  71    Civil marriage          House / apartment        -13528         -980       1        1         0        Others
+  72    Single / not married    House / apartment        -22922       365243       0        1         0        Others
+  73    Single / not married    Municipal apartment      -11528         -606       0        1         1        Others
+  74    Widow                   House / apartment        -19923        -2078       1        1         0        Others
+  75    Married                 House / apartment        -17461         -583       0        0         0        Others
+  76    Widow                   House / apartment        -19538        -5880       0        0         0        Others
+  77    Widow                   House / apartment        -22034       365243       0        0         0        Others
+  78    Civil marriage          House / apartment        -17800        -1086       0        0         0        Others
+  79    Married                 House / apartment        -19764        -6944       0        0         0        Others
+  80    Married                 House / apartment        -11855        -4583       0        0         0        Others
+  81    Married                 House / apartment        -22121       365243       0        1         0        Others
+  82    Widow                   Co-op apartment          -20012         -584       0        0         0        Others
+  83    Married                 House / apartment        -13592        -3504       0        1         1        Others
+  84    Widow                   House / apartment        -20723       365243       0        1         0        Others
+  85    Married                 House / apartment        -18517        -3944       0        1         0        Others
+  86    Married                 House / apartment        -17562        -1261       0        0         0        Others
+  87    Married                 House / apartment        -17203        -1431       0        0         1        Others
+  88    Married                 House / apartment        -20814       365243       0        0         0        Others
+  89    Single / not married    House / apartment        -17461        -2134       0        0         0        Others
+  90    Married                 House / apartment        -15976         -854       0        0         0        Others
+  91    Married                 House / apartment        -18752       -11906       0        1         0        Others
+  92    Widow                   House / apartment        -24387       365243       0        0         0        Others
+  93    Married                 House / apartment        -14474        -2259       0        0         1        Others
+  94    Married                 House / apartment        -15493       365243       0        0         0        Others
+  95    Single / not married    House / apartment        -20132       365243       0        0         0        Others
+  96    Widow                   House / apartment        -23902       365243       0        1         0        Others
+  97    Married                 House / apartment        -20264        -2531       1        1         0        Others
+  98    Married                 House / apartment        -19010        -6761       1        1         0        Others
+  99    Single / not married    House / apartment        -14638        -5891       0        0         0        Others
+ 100    Married                 House / apartment        -15151        -1162       0        0         0        Others
+
+        Family_                         Employed_    Employed_
+ Obs    Members    label       Age         Day          Year
+
+   1       2         0       0.54682       1477       -0.13112
+   2       2         1       0.46057       1002       -0.34131
+   3       2         0       1.49556          0       -0.77784
+   4       2         0       1.23681          0       -0.77784
+   5       2         0       0.28807       3366        0.70961
+   6       2         0      -0.31567       1639       -0.05028
+   7       3         0      -1.60941        313       -0.63233
+   8       1         0      -1.78190       1505       -0.11495
+   9       3         1       0.28807        678       -0.47065
+  10       2         0       0.20182        235       -0.68083
+  11       2         1       1.49556          0       -0.77784
+  12       2         0      -1.43691       1495       -0.11495
+  13       2         1       0.97806          0       -0.77784
+  14       2         0       0.71932       1077       -0.30897
+  15       3         0      -1.60941       1966        0.09523
+  16       1         1      -0.57442        919       -0.37364
+  17       4         0      -1.09191       1220       -0.24430
+  18       2         0      -1.17816        622       -0.50299
+  19       1         0      -1.43691       2152        0.17607
+  20       2         1      -1.52316        564       -0.53532
+  21       1         0       0.20182       1904        0.06289
+  22       3         0      -0.66067        141       -0.71317
+  23       1         0      -0.83317       3153        0.61260
+  24       2         1       0.54682       1285       -0.21196
+  25       3         0      -0.57442       2512        0.33775
+  26       1         0       1.49556          0       -0.77784
+  27       2         0      -1.60941        828       -0.40598
+  28       4         1      -1.09191        925       -0.37364
+  29       2         0       0.02932       9363        3.36116
+  30       2         0       0.20182       3261        0.66111
+  31       2         0      -0.57442       4568        1.24315
+  32       2         0       0.02932        196       -0.69700
+  33       3         1      -0.91941       1626       -0.05028
+  34       2         1       0.80557        555       -0.53532
+  35       2         0      -0.14317       2827        0.46709
+  36       4         0      -1.43691       1539       -0.09879
+  37       2         0      -0.14317       9698        3.52284
+  38       1         1      -0.14317       1458       -0.13112
+  39       1         0       1.75430          0       -0.77784
+  40       3         0      -0.31567       6645        2.16473
+  41       3         0      -0.83317       3663        0.83896
+  42       2         0       1.49556          0       -0.77784
+  43       1         1       0.54682       1905        0.06289
+  44       2         0      -0.91941        340       -0.63233
+  45       1         0      -1.17816       1497       -0.11495
+  46       3         0       0.11557        552       -0.53532
+  47       2         0      -1.17816       1830        0.03056
+  48       2         0       1.66806          0       -0.77784
+  49       1         1       0.46057       2470        0.32158
+  50       2         1       0.46057        931       -0.37364
+  51       3         0       0.46057          0       -0.77784
+  52       2         1       1.15056          0       -0.77784
+  53       2         0       0.46057        157       -0.71317
+  54       2         1       0.02932        248       -0.66466
+  55       3         0      -0.40192       4686        1.29166
+  56       2         0      -1.52316       1259       -0.22813
+  57       1         1       0.46057       2470        0.32158
+  58       2         0      -1.60941        505       -0.55149
+  59       2         0       0.28807        657       -0.48682
+  60       3         0      -0.48817       5176        1.51801
+  61       3         0      -1.35066        508       -0.55149
+  62       1         0       1.49556          0       -0.77784
+  63       2         0       1.58181          0       -0.77784
+  64       4         0      -1.60941       1707       -0.01795
+  65       2         0       0.97806       1266       -0.21196
+  66       2         0       1.15056          0       -0.77784
+  67       2         0      -1.52316       2654        0.40242
+  68       3         1      -1.86815        913       -0.37364
+  69       2         0      -0.83317        777       -0.43831
+  70       1         0       1.06431          0       -0.77784
+  71       3         0      -0.74692        980       -0.34131
+  72       1         0       1.40931          0       -0.77784
+  73       1         1      -1.26441        606       -0.50299
+  74       1         0       0.71932       2078        0.14373
+  75       2         0       0.11557        583       -0.51915
+  76       1         0       0.63307       5880        1.82520
+  77       1         0       1.23681          0       -0.77784
+  78       2         1       0.20182       1086       -0.29280
+  79       2         1       0.71932       6944        2.29407
+  80       2         0      -1.17816       4583        1.24315
+  81       2         0       1.23681          0       -0.77784
+  82       1         1       0.71932        584       -0.51915
+  83       2         0      -0.74692       3504        0.77428
+  84       1         0       0.89181          0       -0.77784
+  85       2         0       0.37432       3944        0.96830
+  86       2         0       0.20182       1261       -0.21196
+  87       2         0       0.11557       1431       -0.14729
+  88       2         0       0.89181          0       -0.77784
+  89       1         0       0.11557       2134        0.15990
+  90       2         1      -0.22942        854       -0.40598
+  91       2         0       0.46057      11906        4.49291
+  92       1         0       1.75430          0       -0.77784
+  93       3         0      -0.57442       2259        0.22457
+  94       3         0      -0.31567          0       -0.77784
+  95       1         0       0.80557          0       -0.77784
+  96       1         1       1.66806          0       -0.77784
+  97       2         1       0.80557       2531        0.33775
+  98       2         0       0.54682       6761        2.21323
+  99       1         0      -0.48817       5891        1.82520
+ 100       3         0      -0.40192       1162       -0.26047
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     2
+
+                                                  The MEANS Procedure
+
+                             Variable            Lower 95%            Mean       Upper 95%
+                                               CL for Mean                     CL for Mean
+                             -------------------------------------------------------------
+                             Annual_income       167102.30       189283.50       211464.70
+                             Age                     43.36           45.66           47.96
+                             Employed_Year            3.58            4.81            6.04
+                             -------------------------------------------------------------
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     3
+
+                                                  The TTEST Procedure
+                                                Variable:  Annual_income
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                    100    189284    111788   11178.8   54000.0    787500
+
+                                            95% CL Mean                  95% CL Std Dev
+                                   Mean     Lower     Upper   Std Dev     Lower     Upper
+                               --------  --------  --------  --------  --------  --------
+                                 189284    167102    211465    111788   98150.8    129862
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    99     16.93    <.0001
+                                                  The TTEST Procedure
+                                                     Variable:  Age
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                    100   45.6600   11.5943    1.1594   24.0000   66.0000
+
+                                            95% CL Mean                  95% CL Std Dev
+                                   Mean     Lower     Upper   Std Dev     Lower     Upper
+                               --------  --------  --------  --------  --------  --------
+                                45.6600   43.3594   47.9606   11.5943   10.1799   13.4689
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    99     39.38    <.0001
+                                                  The TTEST Procedure
+                                                Variable:  Employed_Year
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                    100    4.8110    6.1851    0.6185         0   32.6000
+
+                                            95% CL Mean                  95% CL Std Dev
+                                   Mean     Lower     Upper   Std Dev     Lower     Upper
+                               --------  --------  --------  --------  --------  --------
+                                 4.8110    3.5837    6.0383    6.1851    5.4305    7.1850
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    99      7.78    <.0001
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     4
+
+                                                  The MEANS Procedure
+
+                                    N                        Lower 95%                       Upper 95%
+                         label    Obs    Variable          CL for Mean            Mean     CL for Mean
+                  ------------------------------------------------------------------------------------
+                             0     75    Annual_income       164544.65       191100.00       217655.35
+                                         Age                     42.28           45.01           47.75
+                                         Employed_Year            3.75            5.30            6.85
+
+                             1     25    Annual_income       141671.99       183834.00       225996.01
+                                         Age                     43.19           47.60           52.01
+                                         Employed_Year            1.75            3.34            4.94
+                  ------------------------------------------------------------------------------------
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     5
+
+                                                  The TTEST Procedure
+                                                Variable:  Annual_income
+
+                 label       Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 0                                75    191100    115418   13327.4   54000.0    787500
+                 1                                25    183834    102142   20428.3   81000.0    472500
+                 Diff (1-2)  Pooled                     7266.0    112312   25937.4                    
+                 Diff (1-2)  Satterthwaite              7266.0             24391.3                    
+
+                                                         95% CL Mean                  95% CL Std Dev
+                 label       Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 0                            191100    164545    217655    115418   99446.7    137550
+                 1                            183834    141672    225996    102142   79755.1    142095
+                 Diff (1-2)  Pooled           7266.0  -44205.9   58737.9    112312   98549.9    130577
+                 Diff (1-2)  Satterthwaite    7266.0  -41829.1   56361.1                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            98      0.28    0.7800
+                                 Satterthwaite  Unequal      46.071      0.30    0.7671
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        74        24      1.28    0.5098
+                                                  The TTEST Procedure
+                                                     Variable:  Age
+
+                 label       Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 0                                75   45.0133   11.8817    1.3720   25.0000   66.0000
+                 1                                25   47.6000   10.6771    2.1354   24.0000   65.0000
+                 Diff (1-2)  Pooled                    -2.5867   11.5983    2.6785                    
+                 Diff (1-2)  Satterthwaite             -2.5867              2.5382                    
+
+                                                         95% CL Mean                  95% CL Std Dev
+                 label       Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 0                           45.0133   42.2796   47.7471   11.8817   10.2375   14.1601
+                 1                           47.6000   43.1927   52.0073   10.6771    8.3370   14.8534
+                 Diff (1-2)  Pooled          -2.5867   -7.9021    2.7287   11.5983   10.1771   13.4845
+                 Diff (1-2)  Satterthwaite   -2.5867   -7.6976    2.5243                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            98     -0.97    0.3366
+                                 Satterthwaite  Unequal      45.395     -1.02    0.3136
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        74        24      1.24    0.5678
+                                                  The TTEST Procedure
+                                                Variable:  Employed_Year
+
+                 label       Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 0                                75    5.3000    6.7362    0.7778         0   32.6000
+                 1                                25    3.3440    3.8606    0.7721         0   19.0000
+                 Diff (1-2)  Pooled                     1.9560    6.1574    1.4220                    
+                 Diff (1-2)  Satterthwaite              1.9560              1.0960                    
+
+                                                         95% CL Mean                  95% CL Std Dev
+                 label       Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 0                            5.3000    3.7501    6.8499    6.7362    5.8040    8.0278
+                 1                            3.3440    1.7504    4.9376    3.8606    3.0145    5.3707
+                 Diff (1-2)  Pooled           1.9560   -0.8659    4.7779    6.1574    5.4029    7.1588
+                 Diff (1-2)  Satterthwaite    1.9560   -0.2283    4.1403                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            98      1.38    0.1721
+                                 Satterthwaite  Unequal      73.035      1.78    0.0785
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        74        24      3.04    0.0032
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     6
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              label            2  0 1     
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                           Dependent Variable: Annual_income
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    label                    1  989901675.0000  989901675.0000       0.08     0.7800
+                    Error                   98 1236173583600.0000 12614016159.1837
+                    Corrected Total         99 1237163485275.0000
+
+                               R-Square: 0.0008  Root MSE: 112312.1372  Mean: 189283.5000
+
+
+                                   Level of                ------Annual_income------
+                                   label                 N         Mean      Std Dev
+
+                                   0                    75  191100.0000  115418.3636
+                                   1                    25  183834.0000  102141.6671
+
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     7
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              label            2  0 1     
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                   The GLM Procedure
+                                           Dependent Variable: Annual_income                     
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   1       989901675    989901675      0.08    0.7800
+                       Error                  98   1236173583600  12614016159                    
+                       Corrected Total        99   1237163485275                                 
+
+                                   R-Square  Coeff Var  Root MSE  Annual_income Mean
+                                   --------  ---------  --------  ------------------
+                                   0.000800   59.33541  112312.1            189283.5
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            label            1  989901675.0  989901675.0      0.08    0.7800
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            label            1  989901675.0  989901675.0      0.08    0.7800
+
+                                                Means for Effect: label            
+
+                                     Level             Mean       Std Dev         N
+                                     --------  ------------  ------------  --------
+                                     0         191100.00000  115418.36357        75
+                                     1         183834.00000  102141.66706        25
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     8
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                   PROJECT.CREDITCARD3
+                                     Dependent Variable               Annual_income
+                                     Covariance Structure                  Diagonal
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method            Model-Based
+                                     Degrees of Freedom Method             Residual
+
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              label            2  0 1     
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         1
+                                            Columns in X                  3
+                                            Columns in Z                  0
+                                            Subjects                      1
+                                            Max Obs per Subject         100
+
+                                                Number of Observations          
+
+                                       Number of Observations Read           100
+                                       Number of Observations Used           100
+                                       Number of Observations Not Used         0
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm          Estimate
+                                             --------  ----------------
+                                             Residual  12614016159.1837
+
+                                                    Fit Statistics           
+
+                                          Statistic                     Value
+                                          ------------------------  ---------
+                                          -2 Res Log Likelihood     2564.9396
+                                          AIC (Smaller is Better)   2566.9396
+                                          AICC (Smaller is Better)  2566.9813
+                                          BIC (Smaller is Better)   2569.5246
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    label            1      98.0      0.08    0.7800
+
+                                                  Least Squares Means                        
+                                                     Effect=label                            
+
+                          label        Estimate  Standard Error        DF   t Value  Pr > |t|
+                          --------  -----------  --------------  --------  --------  --------
+                          0         191100.0000      12968.6885      98.0     14.74    <.0001
+                          1         183834.0000      22462.4274      98.0      8.18    <.0001

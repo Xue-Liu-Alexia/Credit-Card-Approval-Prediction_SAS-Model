@@ -1,0 +1,191 @@
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                            GENDER    Frequency    Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                                              3      3.00            3         3.00
+                            F                62     62.00           65        65.00
+                            M                35     35.00          100       100.00
+
+                                                                  Cumulative    Cumulative
+                           Car_Owner    Frequency    Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           N                   55     55.00           55        55.00
+                           Y                   45     45.00          100       100.00
+
+                                                                    Cumulative    Cumulative
+                         Propert_Owner    Frequency    Percent     Frequency      Percent
+                         ----------------------------------------------------------------------
+                         N                       31     31.00           31        31.00
+                         Y                       69     69.00          100       100.00
+
+                                                                       Cumulative    Cumulative
+                     Type_Income             Frequency    Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     Commercial associate           22     22.00           22        22.00
+                     Pensioner                      25     25.00           47        47.00
+                     State servant                   8      8.00           55        55.00
+                     Working                        45     45.00          100       100.00
+
+                                                                            Cumulative    Cumulative
+                 EDUCATION                        Frequency    Percent     Frequency      Percent
+                 --------------------------------------------------------------------------------------
+                 Higher education                        27     27.00           27        27.00
+                 Incomplete higher                        3      3.00           30        30.00
+                 Lower secondary                          1      1.00           31        31.00
+                 Secondary / secondary special           69     69.00          100       100.00
+
+                                                                       Cumulative    Cumulative
+                     Marital_status          Frequency    Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     Civil marriage                  5      5.00            5         5.00
+                     Married                        69     69.00           74        74.00
+                     Separated                       3      3.00           77        77.00
+                     Single / not married           13     13.00           90        90.00
+                     Widow                          10     10.00          100       100.00
+
+                                                                       Cumulative    Cumulative
+                      Housing_type           Frequency    Percent     Frequency      Percent
+                      ----------------------------------------------------------------------------
+                      Co-op apartment                1      1.00            1         1.00
+                      House / apartment             90     90.00           91        91.00
+                      Municipal apartment            1      1.00           92        92.00
+                      Rented apartment               1      1.00           93        93.00
+                      With parents                   7      7.00          100       100.00
+
+                                                                        Cumulative    Cumulative
+                     Type_Occupation          Frequency    Percent     Frequency      Percent
+                     ------------------------------------------------------------------------------
+                                                     32     32.00           32        32.00
+                     Accountants                      3      3.00           35        35.00
+                     Cleaning staff                   3      3.00           38        38.00
+                     Cooking staff                    4      4.00           42        42.00
+                     Core staff                       9      9.00           51        51.00
+                     Drivers                          4      4.00           55        55.00
+                     High skill tech staff            5      5.00           60        60.00
+                     IT staff                         1      1.00           61        61.00
+                     Laborers                        17     17.00           78        78.00
+                     Managers                         7      7.00           85        85.00
+                     Medicine staff                   4      4.00           89        89.00
+                     Private service staff            2      2.00           91        91.00
+                     Sales staff                      6      6.00           97        97.00
+                     Secretaries                      1      1.00           98        98.00
+                     Security staff                   2      2.00          100       100.00
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     2
+
+                                                  The MEANS Procedure
+
+                                                Variable          N Miss
+                                                ------------------------
+                                                Ind_ID                 0
+                                                CHILDREN               0
+                                                Annual_income          4
+                                                Birthday_count         1
+                                                Employed_days          0
+                                                Mobile_phone           0
+                                                Work_Phone             0
+                                                Phone                  0
+                                                EMAIL_ID               0
+                                                Family_Members         0
+                                                label                  0
+                                                ------------------------
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     3
+
+                                                  The MEANS Procedure
+
+                                            Variable                 N Miss
+                                            -------------------------------
+                                            Ind_ID                        0
+                                            CHILDREN                      0
+                                            Annual_income                 0
+                                            Birthday_count                0
+                                            Employed_days                 0
+                                            Mobile_phone                  0
+                                            Work_Phone                    0
+                                            Phone                         0
+                                            EMAIL_ID                      0
+                                            Family_Members                0
+                                            label                         0
+                                            _TYPE_                        0
+                                            _FREQ_                        0
+                                            Annual_income_median          0
+                                            Birthday_count_median         0
+                                            -------------------------------
+
+                                                   The Jenner System             11:06 Saturday, November 28, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                            GENDER    Frequency    Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            F                65     65.00           65        65.00
+                            M                35     35.00          100       100.00
+
+                                                                  Cumulative    Cumulative
+                           Car_Owner    Frequency    Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           N                   55     55.00           55        55.00
+                           Y                   45     45.00          100       100.00
+
+                                                                    Cumulative    Cumulative
+                         Propert_Owner    Frequency    Percent     Frequency      Percent
+                         ----------------------------------------------------------------------
+                         N                       31     31.00           31        31.00
+                         Y                       69     69.00          100       100.00
+
+                                                                       Cumulative    Cumulative
+                     Type_Income             Frequency    Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     Commercial associate           22     22.00           22        22.00
+                     Pensioner                      25     25.00           47        47.00
+                     State servant                   8      8.00           55        55.00
+                     Working                        45     45.00          100       100.00
+
+                                                                            Cumulative    Cumulative
+                 EDUCATION                        Frequency    Percent     Frequency      Percent
+                 --------------------------------------------------------------------------------------
+                 Higher education                        27     27.00           27        27.00
+                 Incomplete higher                        3      3.00           30        30.00
+                 Lower secondary                          1      1.00           31        31.00
+                 Secondary / secondary special           69     69.00          100       100.00
+
+                                                                       Cumulative    Cumulative
+                     Marital_status          Frequency    Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     Civil marriage                  5      5.00            5         5.00
+                     Married                        69     69.00           74        74.00
+                     Separated                       3      3.00           77        77.00
+                     Single / not married           13     13.00           90        90.00
+                     Widow                          10     10.00          100       100.00
+
+                                                                       Cumulative    Cumulative
+                      Housing_type           Frequency    Percent     Frequency      Percent
+                      ----------------------------------------------------------------------------
+                      Co-op apartment                1      1.00            1         1.00
+                      House / apartment             90     90.00           91        91.00
+                      Municipal apartment            1      1.00           92        92.00
+                      Rented apartment               1      1.00           93        93.00
+                      With parents                   7      7.00          100       100.00
+
+                                                                        Cumulative    Cumulative
+                     Type_Occupation          Frequency    Percent     Frequency      Percent
+                     ------------------------------------------------------------------------------
+                                                     32     32.00           32        32.00
+                     Accountants                      3      3.00           35        35.00
+                     Cleaning staff                   3      3.00           38        38.00
+                     Cooking staff                    4      4.00           42        42.00
+                     Core staff                       9      9.00           51        51.00
+                     Drivers                          4      4.00           55        55.00
+                     High skill tech staff            5      5.00           60        60.00
+                     IT staff                         1      1.00           61        61.00
+                     Laborers                        17     17.00           78        78.00
+                     Managers                         7      7.00           85        85.00
+                     Medicine staff                   4      4.00           89        89.00
+                     Private service staff            2      2.00           91        91.00
+                     Sales staff                      6      6.00           97        97.00
+                     Secretaries                      1      1.00           98        98.00
+                     Security staff                   2      2.00          100       100.00

@@ -1,0 +1,245 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Stand-in for the PROC IMPORT of Credit_card.csv: 100 rows of the file, read inline */
+5          libname project ".";
+NOTE: Library PROJECT assigned path=..
+6          data project.CreditCard;
+7          infile datalines dsd truncover;
+8          length Ind_ID 8 GENDER $1 Car_Owner $1 Propert_Owner $1 CHILDREN 8 Annual_income 8 Type_Income $20 EDUCATION $30 Marital_status $22 Housing_type $20 Birthday_count 8 Employed_days 8 Mobile_phone 8 Work_Phone 8 Phone 8 EMAIL_ID 8 Type_Occupation $22 Family_Members 8 label 8;
+9          input Ind_ID GENDER Car_Owner Propert_Owner CHILDREN Annual_income Type_Income EDUCATION Marital_status Housing_type Birthday_count Employed_days Mobile_phone Work_Phone Phone EMAIL_ID Type_Occupation Family_Members label;
+10         datalines;
+111        ;
+112        run;
+NOTE: DATA PROJECT.CREDITCARD
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set PROJECT.CREDITCARD has 100 observations and 19 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+113
+114        /* Replace Numeric Missing Values with Median*/
+115        * Calculate Median;
+116        proc summary data=project.CreditCard nway;
+117            var Annual_income Birthday_count;
+118            output out=MedianValues median=Annual_income_median Birthday_count_median;
+119        run;
+NOTE: PROC SUMMARY
+NOTE: Output dataset WORK.MEDIANVALUES has 1 observations and 4 variables.
+NOTE: PROC SUMMARY statement used.
+120
+121        data project.CreditCard2;
+122            set project.CreditCard;
+123            if _N_ = 1 then set MedianValues;
+124            if missing(Annual_income) then Annual_income = Annual_income_median;
+125            if missing(Birthday_count) then Birthday_count = Birthday_count_median;
+126        run;
+NOTE: DATA PROJECT.CREDITCARD2
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD.
+NOTE: There were 1 observations read from the data set WORK.MEDIANVALUES.
+NOTE: The data set PROJECT.CREDITCARD2 has 100 observations and 23 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+127        /* Replace Missing Values for Gender with Mode */
+128        proc freq data=project.CreditCard2 noprint;
+129            table GENDER / out=Mode(drop=percent count) noprint;
+130            where GENDER is not missing;
+131        run;
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.MODE has 2 observations and 1 variables.
+NOTE: PROC FREQ statement used.
+132
+133        data project.CreditCard2;
+134            set project.CreditCard2;
+135            if missing(GENDER) then GENDER = 'F';
+136        run;
+NOTE: DATA PROJECT.CREDITCARD2
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD2.
+NOTE: The data set PROJECT.CREDITCARD2 has 100 observations and 23 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+137        /* Replace Missing Values for Gender with "Unknown" */
+138        data project.CreditCard2;
+139            set project.CreditCard2;
+140            if missing(Type_Occupation) then Type_Occupation = "Unknown";
+141        run;
+NOTE: DATA PROJECT.CREDITCARD2
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD2.
+NOTE: The data set PROJECT.CREDITCARD2 has 100 observations and 23 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+142
+143        /* Replace the value for less than 100 in each category with "Others" */
+144        proc sql;
+145           create table OccupationCounts as
+146           select Type_Occupation, count(*) as count
+147           from project.CreditCard2
+148           group by Type_Occupation;
+149        quit;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.OCCUPATIONCOUNTS created.
+NOTE: PROC SQL statement used.
+150
+151        data project.CreditCard2;
+152            if _N_ = 1 then do;
+153                declare hash h(dataset: "OccupationCounts");
+154                h.defineKey("Type_Occupation");
+155                h.defineData("count");
+156                h.defineDone();
+157            end;
+158
+159            set project.CreditCard2;
+160
+161            rc = h.find();
+162            if rc = 0 then do;
+163                if count < 100 then Type_Occupation = "Others";
+164            end;
+165        run;
+NOTE: DATA PROJECT.CREDITCARD2
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD2.
+NOTE: The data set PROJECT.CREDITCARD2 has 100 observations and 25 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+166        /* =============================================================================================== */
+167
+168        /* Univariate Analysis*/
+169        data project.CreditCard3;
+170        set project.CreditCard2;
+171        Age = int(abs(Birthday_count) / 365.25);
+172        if Employed_days = 365243 then do;
+173          Employed_Day = 0;
+174          Employed_Year = 0;
+175        end;
+176        else do;
+177          Employed_Day = abs(Employed_days);
+178          Employed_Year = round(Employed_Day / 365.25, 0.1);
+179        end;
+180        drop Ind_ID _TYPE_ _FREQ_ Annual_income_median Birthday_count_median count rc Mobile_phone;
+181        run;
+NOTE: DATA PROJECT.CREDITCARD3
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD2.
+NOTE: The data set PROJECT.CREDITCARD3 has 100 observations and 20 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+182        /* Hypothesis Testing */
+183        * Centering & Standardizing Values;
+184        proc standard data=project.CreditCard3 out=project.CreditCard3stand mean=0 std=1;
+185        var Annual_income Age Employed_Year;
+186        run;
+NOTE: PROC STANDARD data=PROJECT.CREDITCARD3
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD3.
+NOTE: The data set PROJECT.CREDITCARD3STAND has 100 observations and 20 variables.
+NOTE: PROC STANDARD elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+187        proc print data=project.CreditCard3stand;run;
+NOTE: PROC PRINT data=PROJECT.CREDITCARD3STAND
+
+NOTE: PROC PRINT completed: 100 observations printed, 20 variables
+188
+189        * Mean and 95% Confidence Interva;
+190        proc means data=project.CreditCard3 lclm mean uclm maxdec=2 alpha=0.05;
+191        var Annual_income Age Employed_Year;
+192        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+193        proc ttest data=project.CreditCard3 alpha=0.05 H0=0;
+194         var Annual_income Age Employed_Year;
+195        run;
+NOTE: PROC TTEST data=PROJECT.CREDITCARD3
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel1.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot1.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel2.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot2.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+196
+197        * Values by Label_Means;
+198        proc means data=project.CreditCard3 lclm mean uclm maxdec=2 alpha=0.05;
+199        class label;
+200        var Annual_income Age Employed_Year;
+201        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+202
+203        * Values by Label_T-Test;
+204        proc ttest data=project.CreditCard3 alpha=0.05;
+205         class label;
+206         var Annual_income Age Employed_Year;
+207        run;
+NOTE: PROC TTEST data=PROJECT.CREDITCARD3
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel3.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot3.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel4.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot4.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel5.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot5.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+208
+209        * Mean comparison for more than 2 groups: Proc Anova: ;
+210        proc anova data=project.CreditCard3 ;
+211         class label;
+212         model Annual_income=label;
+213         means label;
+214        run;
+215
+216        * proc glm_Same as above;
+217        proc glm data=project.CreditCard3;
+NOTE: PROC ANOVA data=PROJECT.CREDITCARD3
+
+218         class label;
+219         model Annual_income=label;
+220         means label;
+221        run;
+222
+223        * proc mixed;
+224        proc mixed data=project.CreditCard3;
+NOTE: PROC GLM data=PROJECT.CREDITCARD3
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+225         class label;
+226         model Annual_income=label;
+227         lsmeans label;
+228        run;
+NOTE: PROC MIXED data=PROJECT.CREDITCARD3
+
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_predicted.svg
+NOTE: ODS plot written: ./ods_output/mixed_residual_histogram_panel.svg
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_obs_order.svg
+NOTE: ODS plot written: ./ods_output/mixed_qq_plot.svg
+NOTE: PROC MIXED ODS Graphics generated.
+NOTE: ODS plot written: ./ods_output/anova_boxplot.svg
+NOTE: ODS plot written: ./ods_output/anova_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot1.svg

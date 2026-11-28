@@ -1,0 +1,178 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Stand-in for the PROC IMPORT of Credit_card.csv: 100 rows of the file, read inline */
+5          libname project ".";
+NOTE: Library PROJECT assigned path=..
+6          data project.CreditCard;
+7          infile datalines dsd truncover;
+8          length Ind_ID 8 GENDER $1 Car_Owner $1 Propert_Owner $1 CHILDREN 8 Annual_income 8 Type_Income $20 EDUCATION $30 Marital_status $22 Housing_type $20 Birthday_count 8 Employed_days 8 Mobile_phone 8 Work_Phone 8 Phone 8 EMAIL_ID 8 Type_Occupation $22 Family_Members 8 label 8;
+9          input Ind_ID GENDER Car_Owner Propert_Owner CHILDREN Annual_income Type_Income EDUCATION Marital_status Housing_type Birthday_count Employed_days Mobile_phone Work_Phone Phone EMAIL_ID Type_Occupation Family_Members label;
+10         datalines;
+111        ;
+112        run;
+NOTE: DATA PROJECT.CREDITCARD
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set PROJECT.CREDITCARD has 100 observations and 19 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+113
+114        /* Replace Numeric Missing Values with Median*/
+115        * Calculate Median;
+116        proc summary data=project.CreditCard nway;
+117            var Annual_income Birthday_count;
+118            output out=MedianValues median=Annual_income_median Birthday_count_median;
+119        run;
+NOTE: PROC SUMMARY
+NOTE: Output dataset WORK.MEDIANVALUES has 1 observations and 4 variables.
+NOTE: PROC SUMMARY statement used.
+120
+121        data project.CreditCard2;
+122            set project.CreditCard;
+123            if _N_ = 1 then set MedianValues;
+124            if missing(Annual_income) then Annual_income = Annual_income_median;
+125            if missing(Birthday_count) then Birthday_count = Birthday_count_median;
+126        run;
+NOTE: DATA PROJECT.CREDITCARD2
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD.
+NOTE: There were 1 observations read from the data set WORK.MEDIANVALUES.
+NOTE: The data set PROJECT.CREDITCARD2 has 100 observations and 23 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+127        /* Replace Missing Values for Gender with Mode */
+128        proc freq data=project.CreditCard2 noprint;
+129            table GENDER / out=Mode(drop=percent count) noprint;
+130            where GENDER is not missing;
+131        run;
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.MODE has 2 observations and 1 variables.
+NOTE: PROC FREQ statement used.
+132
+133        data project.CreditCard2;
+134            set project.CreditCard2;
+135            if missing(GENDER) then GENDER = 'F';
+136        run;
+NOTE: DATA PROJECT.CREDITCARD2
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD2.
+NOTE: The data set PROJECT.CREDITCARD2 has 100 observations and 23 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+137        /* Replace Missing Values for Gender with "Unknown" */
+138        data project.CreditCard2;
+139            set project.CreditCard2;
+140            if missing(Type_Occupation) then Type_Occupation = "Unknown";
+141        run;
+NOTE: DATA PROJECT.CREDITCARD2
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD2.
+NOTE: The data set PROJECT.CREDITCARD2 has 100 observations and 23 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+142
+143        /* Replace the value for less than 100 in each category with "Others" */
+144        proc sql;
+145           create table OccupationCounts as
+146           select Type_Occupation, count(*) as count
+147           from project.CreditCard2
+148           group by Type_Occupation;
+149        quit;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.OCCUPATIONCOUNTS created.
+NOTE: PROC SQL statement used.
+150
+151        data project.CreditCard2;
+152            if _N_ = 1 then do;
+153                declare hash h(dataset: "OccupationCounts");
+154                h.defineKey("Type_Occupation");
+155                h.defineData("count");
+156                h.defineDone();
+157            end;
+158
+159            set project.CreditCard2;
+160
+161            rc = h.find();
+162            if rc = 0 then do;
+163                if count < 100 then Type_Occupation = "Others";
+164            end;
+165        run;
+NOTE: DATA PROJECT.CREDITCARD2
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD2.
+NOTE: The data set PROJECT.CREDITCARD2 has 100 observations and 25 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+166        /* =============================================================================================== */
+167
+168        /* Univariate Analysis*/
+169        data project.CreditCard3;
+170        set project.CreditCard2;
+171        Age = int(abs(Birthday_count) / 365.25);
+172        if Employed_days = 365243 then do;
+173          Employed_Day = 0;
+174          Employed_Year = 0;
+175        end;
+176        else do;
+177          Employed_Day = abs(Employed_days);
+178          Employed_Year = round(Employed_Day / 365.25, 0.1);
+179        end;
+180        drop Ind_ID _TYPE_ _FREQ_ Annual_income_median Birthday_count_median count rc Mobile_phone;
+181        run;
+NOTE: DATA PROJECT.CREDITCARD3
+
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD2.
+NOTE: The data set PROJECT.CREDITCARD3 has 100 observations and 20 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+182        * vbar and chisq;
+183        proc freq data=project.CreditCard3;
+184        tables CHILDREN*label / norow nocol nopercent;
+185        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+186        proc freq data=project.CreditCard3;
+187        tables CHILDREN*label / chisq fisher;
+188        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+189        proc sort data=project.CreditCard3
+190        	out=credit2;
+191        by CHILDREN;
+192        proc freq data=credit2 noprint;
+NOTE: PROC SORT data=PROJECT.CREDITCARD3
+
+NOTE: There were 100 observations read from the data set PROJECT.CREDITCARD3.
+NOTE: The data set WORK.CREDIT2 has 100 observations and 20 variables.
+NOTE: PROC SORT statement used.
+193        by CHILDREN;
+194        tables label / out=freqout;
+195        run;
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.FREQOUT has 6 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+196        proc sgplot data=freqout;
+197        vbar CHILDREN / response=percent
+198        	group=label groupdisplay=stack;
+199        xaxis discreteorder=data;
+200        	yaxis grid values=(0 to 100 by 10)
+201        	label="percentage of label";
+202        run;
+NOTE: PROC SGPLOT data=WORK.FREQOUT
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_anova_levene_normality",
+  "source_file": "Credit Card Approval Prediction.sas",
+  "source_blob_sha": "af543029bef877c799ff8c9408ce7f73203e0b8c",
+  "source_commit": "cde0528dfb67b5e81d9cc7b1379788f6c5db136f",
+  "notes": "One-way ANOVAs of Annual_income, normality tests by label, Levene test in PROC GLM. Source: lines 44-120 and 810-867. The PROC IMPORT of Credit_card.csv is replaced by a data step reading 100 of its rows inline; libname points at the working directory; the analysis statements are unchanged."
+}
